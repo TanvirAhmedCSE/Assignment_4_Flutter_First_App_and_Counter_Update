@@ -10,7 +10,7 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Flutter Demo',
+      title: 'Flutter Counter App',
       debugShowCheckedModeBanner: false,
       home: const MyHomePage(title: 'Flutter Counter App'),
     );
@@ -57,6 +57,7 @@ class _MyHomePageState extends State<MyHomePage> {
         backgroundColor: Colors.amber,
         title: Text(widget.title),
         titleSpacing: 5,
+        toolbarHeight: 70,
         leading: IconButton(onPressed: (){}, icon: Icon(Icons.menu)),
         actions: [
           IconButton(onPressed: (){}, icon: Icon(Icons.save)),
